@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeBridge — Início</title>
+<meta name="description" content="SafeBridge: prevenção e segurança inteligente na Ponte Dona Amélia. PAP do Curso de Técnico de Eletrónica, Automação e Comando.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Montserrat:wght@500;700;800&family=Noticia+Text:wght@400;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a href="index.html" class="brand"><img src="img/logo.png" alt="SafeBridge"></a>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="links">
+      <a href="index.html" class="active">Início</a>
+      <a href="especificacoes.html">Especificações</a>
+      <a href="descricao.html">Descrição</a>
+      <a href="https://78b62c7c-890e-4f34-9afe-bf4756ff89c7.filesusr.com/ugd/240c57_5fdea6054f6446edbe0c2f58fdc4f232.pdf" target="_blank" rel="noopener">Manual De Utilizador</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>SAFEBRIDGE</h1>
+      <p class="sub">Prevenção e segurança inteligente na Ponte Dona Amélia</p>
+    </div>
+    <img src="img/logo.png" alt="Logótipo SafeBridge" class="hero-logo">
+  </section>
+
+  <section class="block split" style="max-width:none">
+    <div>
+      <h2>Caracterização</h2>
+      <p>O safebridge é um sistema inteligente desenvolvido no âmbito da Prova de Aptidão Profissional (PAP), com o objetivo de aumentar a segurança na Ponte Dona Amélia. Através de sensores, o sistema deteta automaticamente a aproximação e a altura dos veículos que se encontram na zona de acesso à ponte.</p>
+      <p>A cancela mantém-se normalmente aberta, permitindo a passagem dos veículos autorizados. Quando é detetado um veículo cuja altura ultrapassa o limite permitido, a cancela fecha automaticamente, impedindo o acesso. Em simultâneo, é ativada a sinalização luminosa vermelha e um alerta sonoro para avisar o condutor.</p>
+      <p>Este projeto surge como resposta à necessidade de prevenir situações de risco provocadas pela passagem de veículos com dimensões superiores às permitidas pela infraestrutura, contribuindo para evitar danos na ponte e garantir a proteção dos seus utilizadores.</p>
+    </div>
+    <figure>
+      <img src="img/ponte.jpg" alt="Ponte Dona Amélia">
+      <figcaption>Ponte Dona Amélia</figcaption>
+    </figure>
+  </section>
+
+  <section class="block dark">
+    <h2>Objetivos do projeto – SafeBridge</h2>
+    <p>Através da integração de sensores e mecanismos automatizados, o safebridge procura tornar o controlo de acesso à ponte mais eficiente, autónomo e fiável.</p>
+  </section>
+
+  <section class="block">
+    <h2>Objetivos principais</h2>
+    <ul class="plain">
+      <li><b>Prevenção de acidentes;</b></li>
+      <li>Reduzir situações de risco associadas à passagem de veículos com altura excessiva;</li>
+      <li><b>Proteção da infraestrutura;</b></li>
+      <li>Evitar danos estruturais provocados por veículos com dimensões inadequadas;</li>
+      <li><b>Automatização e inovação;</b></li>
+      <li>Aplicar tecnologia inteligente para tornar o controlo de acesso mais autónomo e eficiente.</li>
+    </ul>
+  </section>
+
+  <section class="block" style="max-width:none">
+    <h2>Como funciona</h2>
+    <p>Experimenta: escolhe um veículo e vê como o sistema reage.</p>
+    <div class="sim">
+      <svg viewBox="0 0 900 260" class="sim-svg" aria-label="Simulação do SafeBridge">
+        <rect width="900" height="260" fill="#f3f2ff"/>
+        <rect x="430" y="215" width="470" height="45" fill="#8fb0ea"/>
+        <g stroke="#c0392b" stroke-width="5" fill="none">
+          <path d="M470 205 L470 70 L880 70 L880 205"/>
+          <path d="M470 70 L520 205 L570 70 L620 205 L670 70 L720 205 L770 70 L820 205 L880 70"/>
+          <path d="M470 120 L880 120" stroke-width="3"/>
+        </g>
+        <rect x="0" y="205" width="900" height="14" fill="#3b3f4a"/>
+        <line x1="0" y1="212" x2="900" y2="212" stroke="#fff" stroke-width="2" stroke-dasharray="18 14"/>
+        <rect x="0" y="219" width="430" height="41" fill="#9fcf8e"/>
+        <g>
+          <rect x="300" y="110" width="10" height="95" fill="#555"/>
+          <rect x="292" y="104" width="26" height="14" rx="3" fill="#1d4ed8"/>
+          <path id="beam" d="M305 118 L305 205" stroke="#22c55e" stroke-width="3" stroke-dasharray="5 5" opacity=".7"/>
+          <text x="305" y="96" text-anchor="middle" class="sim-lbl">Sensor</text>
+        </g>
+        <g>
+          <rect x="398" y="120" width="6" height="85" fill="#444"/>
+          <rect x="388" y="62" width="26" height="62" rx="5" fill="#1f2937"/>
+          <circle id="tl-r" cx="401" cy="76" r="7" fill="#4b1c1c"/>
+          <circle id="tl-a" cx="401" cy="93" r="7" fill="#4b3a12"/>
+          <circle id="tl-g" cx="401" cy="110" r="7" fill="#22c55e"/>
+        </g>
+        <g>
+          <rect x="436" y="170" width="14" height="36" fill="#374151"/>
+          <g id="barrier" style="transform-origin:443px 176px">
+            <rect x="340" y="172" width="103" height="8" fill="#f97316"/>
+            <rect x="352" y="172" width="14" height="8" fill="#fff"/><rect x="380" y="172" width="14" height="8" fill="#fff"/><rect x="408" y="172" width="14" height="8" fill="#fff"/>
+          </g>
+        </g>
+        <g id="vehicle" transform="translate(-200,0)"></g>
+      </svg>
+      <div class="sim-ui">
+        <div class="sim-btns">
+          <button class="btn" data-v="car"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17H3v-5l2-5h11l3 5h2v5h-2"/><path d="M9 17h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 12h14"/></svg>Ligeiro</button>
+          <button class="btn" data-v="truck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 17V6H2v11h2"/><path d="M14 9h4l4 4v4h-2"/><path d="M9 17h7"/><circle cx="6.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg>Pesado</button>
+        </div>
+        <div class="sim-status" id="status"><b>Estado:</b> <span>Sistema pronto · semáforo verde</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Instalação e Ligações – SafeBridge</h2>
+    <p>O sistema SafeBridge é constituído por vários componentes eletrónicos ligados a uma placa Arduíno, responsável por controlar e coordenar todo o funcionamento do projeto.</p>
+    <p>A instalação dos componentes foi realizada de forma organizada, garantindo a comunicação entre os diferentes dispositivos e permitindo o funcionamento automático do sistema.</p>
+    <h3>Processo de instalação</h3>
+    <ol>
+      <li>Colocação dos sensores nas zonas de deteção dos veículos.</li>
+      <li>Instalação do Arduino, responsável pelo controlo do sistema.</li>
+      <li>Ligação dos sensores às entradas correspondentes do Arduino.</li>
+      <li>Ligação do servomotor responsável pelo movimento da cancela.</li>
+      <li>Instalação dos LEDs para representar o funcionamento do semáforo.</li>
+      <li>Ligação do LCD I2C para apresentar informações.</li>
+      <li>Verificação das ligações e realização de testes para confirmar o funcionamento.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="img/logo.png" alt="SafeBridge">
+    <p>© 2026 Safebridge. Todos os direitos reservados.<br>Safebridge - Gestão de Infraestruturas</p>
+    <img src="img/escola.png" alt="Escola Profissional de Salvaterra de Magos" class="school">
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
