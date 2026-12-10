@@ -9,6 +9,28 @@ const io = new IntersectionObserver(es => es.forEach(e => {
 document.querySelectorAll('.block,.comp,.photos img,.names div,.mentors div,.course')
   .forEach(el => { el.classList.add('reveal'); io.observe(el); });
 
+// ---------- Janela para ver imagens (Placa, Código, Cartaz) ----------
+const lb = document.getElementById('lightbox');
+if (lb) {
+  const lbImg = document.getElementById('lb-img');
+  const lbTitle = document.getElementById('lb-title');
+  const lbClose = lb.querySelector('.lb-close');
+  let lastBtn = null;
+  const closeLb = () => {
+    lb.hidden = true; lbImg.removeAttribute('src'); document.body.style.overflow = '';
+    if (lastBtn) lastBtn.focus();
+  };
+  document.querySelectorAll('[data-img]').forEach(b => b.addEventListener('click', () => {
+    lastBtn = b;
+    lbImg.src = b.dataset.img; lbImg.alt = b.dataset.title;
+    lbTitle.textContent = b.dataset.title;
+    lb.hidden = false; document.body.style.overflow = 'hidden'; lbClose.focus();
+  }));
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
+}
+
 // ---------- Simulador SafeBridge (só na página Início) ----------
 const vehicle = document.getElementById('vehicle');
 if (vehicle) {
